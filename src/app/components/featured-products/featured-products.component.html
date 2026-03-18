@@ -1,0 +1,9 @@
+<section class="featured-products">
+  <h2 class="section-title">{{ title }}</h2>
+  <div class="products-grid" [style.grid-template-columns]="'repeat(' + products.length + ', 1fr)'">
+    <app-product-card
+      *ngFor="let product of products"
+      [product]="product"
+    ></app-product-card>
+  </div>
+</section>

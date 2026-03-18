@@ -1,0 +1,23 @@
+.hero-section {
+  height: 500px; /* Ajusta según tu diseño de Figma */
+  background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
+                    url('/images/hero/maradona.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end; /* El texto está abajo en tu diseño */
+  justify-content: center;
+  padding-bottom: 50px;
+  border-bottom-left-radius: 40px; /* El redondeado que se ve en Figma */
+  border-bottom-right-radius: 40px;
+}
+
+.hero-title {
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+  max-width: 800px;
+  text-transform: uppercase;
+}

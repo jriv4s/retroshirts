@@ -1,0 +1,49 @@
+<div class="form-wrapper">
+
+  <div class="form-row">
+    <div class="field">
+      <label class="field-label">Nombre</label>
+      <input
+        type="text"
+        class="field-input"
+        placeholder="Jhon"
+        [(ngModel)]="nombre"
+        name="nombre"
+      />
+    </div>
+    <div class="field">
+      <label class="field-label">Apellido/s</label>
+      <input
+        type="text"
+        class="field-input"
+        placeholder="Doe"
+        [(ngModel)]="apellidos"
+        name="apellidos"
+      />
+    </div>
+  </div>
+
+  <div class="field">
+    <label class="field-label">Asunto</label>
+    <input
+      type="text"
+      class="field-input"
+      placeholder="ej: Pregunta sobre pedido"
+      [(ngModel)]="asunto"
+      name="asunto"
+    />
+  </div>
+
+  <div class="field">
+    <label class="field-label">Mensaje</label>
+    <textarea
+      class="field-input field-textarea"
+      placeholder="Escribe tu mensaje aquí..."
+      [(ngModel)]="mensaje"
+      name="mensaje"
+    ></textarea>
+  </div>
+
+  <button class="btn-submit" (click)="enviar()">Enviar mensaje</button>
+
+</div>

@@ -1,0 +1,136 @@
+.main-header {
+  background-color: #3a7d44;
+  color: white;
+  width: 100%;
+}
+
+/* --- Fila superior --- */
+.header-top {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 14px 48px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo img {
+  height: 72px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  white-space: nowrap;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.nav-link:hover {
+  border-bottom-color: rgba(255,255,255,0.4);
+}
+
+.nav-link.active {
+  color: #d4e157;
+  font-weight: bold;
+  border-bottom-color: #d4e157;
+}
+
+.user-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.icon:hover {
+  opacity: 1;
+}
+
+/* --- Fila inferior: buscador --- */
+.header-bottom {
+  background-color: rgba(0,0,0,0.12);
+  padding: 10px 48px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 24px;
+  padding: 8px 20px;
+  width: 100%;
+  max-width: 480px;
+  transition: background 0.2s ease;
+}
+
+.search-bar:focus-within {
+  background-color: rgba(255,255,255,0.22);
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.9rem;
+  color: white;
+  width: 100%;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* --- Dropdown --- */
+.user-dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  min-width: 160px;
+  overflow: hidden;
+  z-index: 100;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 20px;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.15s ease;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f5f5f5;
+}

@@ -1,0 +1,16 @@
+<div class="product-card">
+  <div class="product-image-wrapper">
+    <img
+      [src]="product.imageUrl"
+      [alt]="product.name"
+      class="product-image"
+    />
+  </div>
+  <div class="product-info">
+    <h3 class="product-name">{{ product.name }}</h3>
+    <p class="product-price">{{ product.price }} €</p>
+    <button class="btn-add-cart" (click)="addToCart()">
+      Añadir al carrito
+    </button>
+  </div>
+</div>

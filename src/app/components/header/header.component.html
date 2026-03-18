@@ -1,0 +1,45 @@
+<header class="main-header">
+
+  <!-- Fila superior -->
+  <div class="header-top">
+    <div class="logo">
+      <img src="images/logos/retroshirts-logo.svg" alt="RetroShirts Logo">
+    </div>
+
+    <nav class="nav-menu">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">Inicio</a>
+      <a routerLink="/tienda" routerLinkActive="active" class="nav-link">Tienda</a>
+      <a routerLink="/contacto" routerLinkActive="active" class="nav-link">Contacto</a>
+      <a routerLink="/nosotros" routerLinkActive="active" class="nav-link">Nosotros</a>
+    </nav>
+
+    <div class="user-icons">
+      <span class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c.51 0 .962-.343 1.087-.835l1.46-5.47H6.106M7.5 14.25L5.106 5.272M15 19.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zm-7.5 0a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/>
+        </svg>
+      </span>
+      <div class="user-dropdown-wrapper">
+        <span class="icon" (click)="toggleDropdown($event)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
+          </svg>
+        </span>
+        <div class="dropdown-menu" *ngIf="dropdownOpen">
+          <a routerLink="/login" (click)="dropdownOpen = false">Iniciar sesión</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fila inferior: búsqueda -->
+  <div class="header-bottom">
+    <div class="search-bar">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="rgba(255,255,255,0.7)" stroke-width="2.2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/>
+      </svg>
+      <input type="text" placeholder="Buscar productos...">
+    </div>
+  </div>
+
+</header>

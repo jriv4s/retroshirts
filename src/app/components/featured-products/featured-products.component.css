@@ -1,0 +1,23 @@
+.featured-products {
+  padding: 40px 24px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff5f5 0%, #fff 100%);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 32px;
+}
+
+.products-grid {
+  display: grid;
+  gap: 24px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .products-grid {
+    justify-content: center;
+  }
+}
